@@ -453,6 +453,9 @@ class Config:
             boolean_option(
                 "show_suggestions_display", False, "Suggestions Display", "show"
             ),
+            boolean_option(
+                "show_stroke_analyzer", False, "Stroke Analyzer", "show"
+            ),
             opacity_option("translation_frame_opacity", "Translation Frame", "opacity"),
             boolean_option("classic_dictionaries_display_order", False, "GUI"),
             # Plugins.

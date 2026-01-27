@@ -242,6 +242,8 @@ class MainWindow(QMainWindow, Ui_MainWindow, WindowStateMixin):
                 self._activate_dialog("suggestions")
             if config_update.get("show_stroke_display", False):
                 self._activate_dialog("paper_tape")
+            if config_update.get("show_stroke_analyzer", False):
+                self._activate_dialog("stroke_analyzer")
 
     @Slot(int)
     def update_machine_type(self, machine_index):

@@ -372,6 +372,12 @@ class ConfigWindow(QDialog, Ui_ConfigWindow, WindowStateMixin):
                         _("Open the suggestions dialog on startup."),
                     ),
                     ConfigOption(
+                        _("Show stroke analyzer:"),
+                        "show_stroke_analyzer",
+                        BooleanOption,
+                        _("Open the stroke analyzer on startup."),
+                    ),
+                    ConfigOption(
                         _("Add translation dialog opacity:"),
                         "translation_frame_opacity",
                         partial(IntOption, maximum=100, minimum=0),
